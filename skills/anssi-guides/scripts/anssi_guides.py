@@ -13,7 +13,7 @@ import os
 import sys
 from collections.abc import Sequence
 
-__version__ = "0.1.0"  # x-release-please-version
+__version__ = "0.0.0"  # x-release-please-version
 
 # Single centralized default for the GitHub repository hosting the rolling index release.
 DEFAULT_INDEX_REPO = "kaaloo/anssi-guides"
