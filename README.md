@@ -50,7 +50,7 @@ uv run pre-commit run gitleaks
 - **Gitleaks (`.github/workflows/gitleaks.yml`):** Full-history secret scan using the open-source Gitleaks CLI verified by SHA-256.
 - **OSV-Scanner (`.github/workflows/osv-scanner.yml`):** Weekly/default-branch vulnerability inventory reported to GitHub Code Scanning plus a blocking PR differential scan (`fail-on-vuln: true`).
 - **Dependency cooldown:** Enforced in both `uv` (`exclude-newer = "1 week"` in `pyproject.toml`, recorded as `exclude-newer-span = "P1W"` in `uv.lock`) and `.github/dependabot.yml` (`default-days: 7`, weekly grouped minor/patch updates, auto-merge disabled).
-- **Code releases (`.github/workflows/release-please.yml`):** Automated semantic releases via `release-please` (`0.1.0` baseline, `always-bump-minor`, `always-update: true`), signed via a scoped GitHub App token. Rolling SQLite index artifacts use the separate `index-latest` tag so code releases and data releases never collide.
+- **Code releases (`.github/workflows/release-please.yml`):** Automated semantic releases via `release-please` (`0.1.0` baseline, `default` versioning with `bump-minor-pre-major: true`, `always-update: true`), signed via a scoped GitHub App token. Rolling SQLite index artifacts use the separate `index-latest` tag so code releases and data releases never collide.
 
 ## Environment Variables & Secrets
 

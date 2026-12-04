@@ -50,7 +50,7 @@ uv run pre-commit run gitleaks
 - **Gitleaks (`.github/workflows/gitleaks.yml`) :** Analyse complète de l'historique Git avec le CLI open source Gitleaks vérifié par SHA-256.
 - **OSV-Scanner (`.github/workflows/osv-scanner.yml`) :** Inventaire hebdomadaire / branche principale remonté dans GitHub Code Scanning et contrôle bloquant sur les PR (`fail-on-vuln: true`).
 - **Délai de maturité des dépendances (7 jours) :** Appliqué à la fois dans `uv` (`exclude-newer = "1 week"` dans `pyproject.toml`, enregistré comme `exclude-newer-span = "P1W"` dans `uv.lock`) et dans `.github/dependabot.yml` (`default-days: 7`, mises à jour mineures/correctifs regroupées, fusion automatique désactivée).
-- **Releases de code (`.github/workflows/release-please.yml`) :** Releases sémantiques automatisées via `release-please` (base `0.1.0`, `always-bump-minor`, `always-update: true`) signées via un jeton GitHub App dédié. L'index SQLite glissant utilise le tag séparé `index-latest` afin d'éviter toute collision avec les releases de code.
+- **Releases de code (`.github/workflows/release-please.yml`) :** Releases sémantiques automatisées via `release-please` (base `0.1.0`, stratégie `default` avec `bump-minor-pre-major: true`, `always-update: true`) signées via un jeton GitHub App dédié. L'index SQLite glissant utilise le tag séparé `index-latest` afin d'éviter toute collision avec les releases de code.
 
 ## Variables d'environnement et secrets
 
