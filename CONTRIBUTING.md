@@ -6,7 +6,7 @@ Thank you for your interest in contributing to `anssi-guides`.
 
 ## Prerequisites
 
-- Python `>= 3.11` (development and CI target Python `3.12`)
+- Python `>= 3.11` (development and CI target Python `3.14`)
 - [`uv`](https://docs.astral.sh/uv/) `>= 0.12.0`
 - Go (used by the official Gitleaks `pre-commit` hook)
 

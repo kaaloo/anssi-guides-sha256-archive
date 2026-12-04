@@ -23,7 +23,7 @@ Boîte à outils autonome et multi-agents pour rechercher, consulter et citer le
 ## Prérequis
 
 - **Utilisation du CLI (utilisateurs / agents IA) :** Python `>= 3.11` (bibliothèque standard uniquement).
-- **Développement et pipeline d'indexation :** Python `3.12` (`.python-version`), [`uv`](https://docs.astral.sh/uv/) `>= 0.12.0` et Go (pour le hook `pre-commit` Gitleaks).
+- **Développement et pipeline d'indexation :** Python `3.14` (`.python-version`), [`uv`](https://docs.astral.sh/uv/) `>= 0.12.0` et Go (pour le hook `pre-commit` Gitleaks).
 
 ## Installation locale (développement)
 

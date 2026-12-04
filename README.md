@@ -23,7 +23,7 @@ A self-contained, cross-harness toolkit for searching, inspecting, and citing of
 ## Prerequisites
 
 - **Runtime CLI (end users / AI agents):** Python `>= 3.11` (standard library only).
-- **Development & index pipeline:** Python `3.12` (`.python-version`), [`uv`](https://docs.astral.sh/uv/) `>= 0.12.0`, and Go (for the Gitleaks `pre-commit` hook).
+- **Development & index pipeline:** Python `3.14` (`.python-version`), [`uv`](https://docs.astral.sh/uv/) `>= 0.12.0`, and Go (for the Gitleaks `pre-commit` hook).
 
 ## Development Setup
 
